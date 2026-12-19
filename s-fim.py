@@ -3,13 +3,12 @@ import time
 import datetime
 
 
-def hash_gen(filename):
+def hash_gen(file):
 
     try:
-        with open(filename, "rb") as filename:
+        with open(file, "rb") as filename:
             data = filename.read()
             hash = hashlib.sha256(data).hexdigest()
-            filename.close()
 
         return hash
 
