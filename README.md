@@ -21,7 +21,7 @@ File Integrity Monitoring represented in Python using cryptographic hashing and 
   1. Clone or download the repository and open a terminal in the 'FIM' folder:
         ```bash
         git clone https://github.com/issa-tb/FIM.git
-        cd FM
+        cd FIM
         ```
      
   2. Make sure Python 3 is installed:
