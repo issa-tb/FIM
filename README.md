@@ -34,7 +34,7 @@ File Integrity Monitoring represented in Python using cryptographic hashing and 
         python s-fim.py
         ```
 
-Now you can test it by modifying, deleting and re-adding the file to what alerts pop up.
+Now you can test it by modifying, deleting and re-adding the file to what alerts pop up.\
 Note: the alerts show only once per change, so a constant spam of alerts won't be produced every time the file is check for change.
 
 
