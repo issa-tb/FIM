@@ -19,20 +19,20 @@ File Integrity Monitoring represented in Python using cryptographic hashing and 
 ## How to run:
 
   1. Clone or download the repository and open a terminal in the 'FIM' folder:
-        '''bash
+        ```bash
         git clone https://github.com/issa-tb/FIM.git
         cd FM
-        '''
+        ```
      
   2. Make sure Python 3 is installed:
-        '''bash
+        ```bash
         python --version
-        '''
+        ```
 
   3. Run the script:
-        '''
+        ```
         python s-fim.py
-        '''
+        ```
 
 Now you can test it by modifying, deleting and re-adding the file to what alerts pop up.
 Note: the alerts show only once per change, so a constant spam of alerts won't be produced every time the file is check for change.
@@ -40,4 +40,4 @@ Note: the alerts show only once per change, so a constant spam of alerts won't b
 
 ## Future additions:
 
-I hope to add multi-file functionality in the near future.
+  - Multi-file functionality
